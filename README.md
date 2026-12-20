@@ -47,6 +47,7 @@ This repo collects awesome AI tools.
 | Microsoft Copilot| Microsoft's AI assistant.|[URL](https://copilot.microsoft.com/)|Free|
 | Le Chat| Mistral.ai's conversational, AI chat service|[URL](https://chat.mistral.ai/chat)|Free|
 | qwen | Alibaba's AI assistant. Includes QwQ-32B, Qwen2.5-Max, Qwen2.5-Plus, Qwen2.5-VL-72B-Instruct and other Qwen LLMs|[URL](https://chat.qwen.ai/)|Free|
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) | - |
 
 ### AI Search engine
 | Name | Description | Links | Fees |  
